@@ -1,0 +1,234 @@
+
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Boava's Beauty - Sua Marca de Beleza</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1>Boava's Beauty</h1>
+
+            <ul>
+
+                <li><a href="#maquiagem">Maquiagem</a></li>
+
+                <li><a href="#roupas">Roupas Exclusivas</a></li>
+
+                <li><a href="#perfumes">Perfumes</a></li>
+
+                <li><a href="#contato">Contato</a></li>
+
+            </ul>
+
+            <button class="cart-icon" onclick="toggleCart()">
+
+                <i class="fas fa-shopping-cart"></i>
+
+                <span id="cart-count">0</span>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="slider-container">
+
+        <div class="slider-wrapper">
+
+            <div class="slide fade">
+
+                <img src="https://www.formulacertaperfumaria.com.br/wp-content/uploads/2022/03/Copia-de-BANNER-FRAN-1.png" alt="Descrição da Foto 1">
+
+            </div>
+
+   
+
+            <div class="slide fade">
+
+                <img src="https://divasforever.com.br/wp-content/uploads/2023/03/bocarosa.jpg" alt="Descrição da Foto 2">
+
+            </div>
+
+   
+
+            <div class="slide fade">
+
+                <img src="https://bocarosa.com.br/cdn/shop/files/Banner_mobile_02_-_MIRELLA_1.png?v=1742913076&width=750" alt="Descrição da Foto 3">
+
+            </div>
+
+           
+
+            </div>
+
+   
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+   
+
+        <div style="text-align:center">
+
+          <span class="dot" onclick="currentSlide(1)"></span>
+
+          <span class="dot" onclick="currentSlide(2)"></span>
+
+          <span class="dot" onclick="currentSlide(3)"></span>
+
+          </div>
+
+    </section>
+
+
+
+    <main>
+
+        <h2 class="section-title">Maquiagens</h2>
+
+        <section id="maquiagem" class="products-grid">
+
+            <div class="product-card">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwQq_TX_WsSottYgsk91MNM8K0XOFDFx_vJSHgW_0TqFzFTOiBd6YyJHabpRvWgLWrx3I&usqp=CAU" alt="Base Boava">
+
+                <h3>Base em creme - by Boava's Beauty</h3>
+
+                <p>R$ 59,90</p>
+
+                <button onclick="addToCart({id: 1, name: 'Base em creme', price: 59.90})">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+
+            <div class="product-card">
+
+                <img src="https://img.br.my-best.com/product_images/d643aca9d99e566d7a4c91c3db05c3ef.jpg?ixlib=rails-4.3.1&q=70&lossless=0&w=800&h=800&fit=clip&s=318dab8f448fc51b8e812bdf109693aa" alt="Base Boava">
+
+                <h3>Base Golden Skin - by Boava's Beauty</h3>
+
+                <p>R$ 87,99</p>
+
+                <button onclick="addToCart({id: 1, name: 'Base Golden Skin', price: 87.99})">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+
+            <div class="product-card">
+
+                <img src="https://epocacosmeticos.vteximg.com.br/arquivos/ids/367010-800-800/mascara-de-cilios-rk-by-kiss-defining-waterproof-4.jpg?v=637130565452100000" alt="Mascara Boava">
+
+                <h3>Mascara de cílios Good Girls - by Boava's Beauty</h3>
+
+                <p>R$ 38,86</p>
+
+                <button onclick="addToCart({id: 1, name: 'Batom Expresso', price: 38.86})">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+
+            <div class="product-card">
+
+                <img src="data:image/jpeg;base64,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" alt="Powder Boava">
+
+                <h3>Pó Facial Solto Rosa Pink - by Boava's Beuaty</h3>
+
+                <p>R$ 64,90</p>
+
+                <button onclick="addToCart({id: 1, name: 'Mascara de cílios Good Girls', price: 64.90})">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+
+            <div class="product-card">
+
+                <img src="https://http2.mlstatic.com/D_NQ_NP_805105-MLB88437023781_072025-O-brilho-labial-lip-gloss-meninas-super-poderosas-sheglam.webp" alt="Lipstick Boava">
+
+                <h3> Lip Gloss Meninas Super Poderosas - by Boava's Beauty</h3>
+
+                <p>R$ 36,90</p>
+
+                <button onclick="addToCart({id: 1, name: 'Lip Gloss Meninas Super Poderosas', price: 36.90})">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+
+            <div class="product-card">
+
+                <img src="https://images.tcdn.com.br/img/img_prod/826475/batom_bala_lipcolor_3_5g_dalla_891_1_760992ef38527de08f970e51439d2ff9.jpg" alt="Lipstick Boava">
+
+                <h3>Batom Expresso</h3>
+
+                <p>R$ 49,90</p>
+
+                <button onclick="addToCart({id: 1, name: 'Batom Expresso', price: 49.90})">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+
+
+    <div id="cart-sidebar" class="cart-modal">
+
+        <div class="cart-content">
+
+            <button class="close-btn" onclick="toggleCart()">&times;</button>
+
+            <h3>Seu Carrinho</h3>
+
+            <div id="cart-items">
+
+                <p>Seu carrinho está vazio.</p>
+
+            </div>
+
+            <p class="cart-total">Total: <span id="cart-total-price">R$ 0,00</span></p>
+
+            <button class="checkout-btn" onclick="checkout()">Finalizar Compra </button>
+
+        </div>
+
+    </div>
+
+
+
+    <section id="localizacao" class="footer-section">
+
+        <h2 class="section-title">Nossa Loja Física</h2>
+
+        <p>Visite-nos! Rua da Beleza, 123 - Cidade MAtelândia, BR</p>
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15582.022378278273!2d-37.075454!3d-10.932824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x70529d3324c478f%3A0x6d9a9f23e440b8a1!2sAracaju%20-%20SE!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+    </section>
+
+
+
+
+</body>
+
+</html>
